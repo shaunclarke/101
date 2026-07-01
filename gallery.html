@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Puppies 101</title>
+<meta name="description" content="Happy graduates, puppy play and proud moments from Puppies 101 classes.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="stylesheet" href="styles/brand.css?v=9">
+<link rel="stylesheet" href="themes/puppy-blue.css">
+</head>
+<body>
+
+<svg class="rough-defs" aria-hidden="true"><defs>
+  <filter id="brushy" x="-12%" y="-30%" width="124%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.013 0.02" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="13" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="brushy-wide" x="-6%" y="-40%" width="112%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.014" numOctaves="3" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="20" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs></svg>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brandmark" href="index.html" aria-label="Puppies 101 — home">
+      <span class="mono" style="display:grid;place-content:center;width:54px;height:54px"><img src="assets/logo.png" alt="Puppies 101 paw logo" style="width:54px;height:54px;object-fit:contain"></span>
+      <span class="stack"><span class="name">Puppies 101</span><span class="role">Force-Free Puppy Training</span></span>
+    </a>
+    <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <nav class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="testimonials.html">Happy Tails</a>
+      <a href="faq.html">FAQ</a>
+      <span class="nav__cta"><a class="btn btn--blush" href="contact.html">Enrol Now</a></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumb reveal">Wagging tails</p>
+    <h1 class="reveal" data-d="1">Moments worth a <span class="script">treat</span></h1>
+    <p class="lede reveal" data-d="2">Happy graduates, first friendships and proud puppy moments. Tap any photo to view it bigger &mdash; and picture your pup here.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:6px">
+  <div class="wrap">
+    <div class="filter-row reveal" data-filter-bar style="margin-bottom:36px">
+      <button class="active" data-f="all">All</button>
+      <button data-f="socialisation">Socialisation</button>
+      <button data-f="training">Training</button>
+      <button data-f="graduates">Graduates</button>
+      <button data-f="play">Playtime</button>
+    </div>
+
+    <div class="gallery-grid reveal" data-d="1">
+      <div class="gallery-item" data-cat="graduates" data-lightbox><image-slot id="pg1" src="assets/photos/pg1.webp" shape="rect" style="height:380px" placeholder="Graduate photo"></image-slot><span class="cap">Top of the class &#10022;</span></div>
+      <div class="gallery-item" data-cat="play" data-lightbox><image-slot id="pg2" src="assets/photos/pg2.webp" shape="rect" style="height:280px" placeholder="Playtime photo"></image-slot><span class="cap">Zoomies!</span></div>
+      <div class="gallery-item" data-cat="training" data-lightbox><image-slot id="pg3" src="assets/photos/pg3.webp" shape="rect" style="height:320px" placeholder="Training photo"></image-slot><span class="cap">Such a good sit</span></div>
+      <div class="gallery-item" data-cat="socialisation" data-lightbox><image-slot id="pg4" src="assets/photos/pg4.webp" shape="rect" style="height:300px" placeholder="Socialisation photo"></image-slot><span class="cap">New best friends</span></div>
+      <div class="gallery-item" data-cat="play" data-lightbox><image-slot id="pg5" src="assets/photos/pg5.webp" shape="rect" style="height:400px" placeholder="Playtime photo"></image-slot><span class="cap">Happy chaos</span></div>
+      <div class="gallery-item" data-cat="training" data-lightbox><image-slot id="pg6" src="assets/photos/pg6.webp" shape="rect" style="height:300px" placeholder="Training photo"></image-slot><span class="cap">Focus &amp; rewards</span></div>
+      <div class="gallery-item" data-cat="graduates" data-lightbox><image-slot id="pg7" src="assets/photos/pg7.webp" shape="rect" style="height:340px" placeholder="Graduate photo"></image-slot><span class="cap">Proud pup</span></div>
+      <div class="gallery-item" data-cat="socialisation" data-lightbox><image-slot id="pg8" src="assets/photos/pg8.webp" shape="rect" style="height:280px" placeholder="Socialisation photo"></image-slot><span class="cap">Making friends</span></div>
+      <div class="gallery-item" data-cat="play" data-lightbox><image-slot id="pg9" src="assets/photos/pg9.webp" shape="rect" style="height:360px" placeholder="Playtime photo"></image-slot><span class="cap">Play bow!</span></div>
+      <div class="gallery-item" data-cat="training" data-lightbox><image-slot id="pg10" src="assets/photos/pg10.webp" shape="rect" style="height:300px" placeholder="Training photo"></image-slot><span class="cap">Loose-lead pro</span></div>
+      <div class="gallery-item" data-cat="graduates" data-lightbox><image-slot id="pg11" src="assets/photos/pg11.webp" shape="rect" style="height:380px" placeholder="Graduate photo"></image-slot><span class="cap">Graduation day</span></div>
+      <div class="gallery-item" data-cat="socialisation" data-lightbox><image-slot id="pg12" src="assets/photos/pg12.webp" shape="rect" style="height:300px" placeholder="Socialisation photo"></image-slot><span class="cap">Confidence growing</span></div>
+    </div>
+
+    <p class="center hand reveal" style="font-size:1.5rem;color:var(--blush-bright);margin-top:36px">Your pup could be next &#10022;</p>
+    <div class="center mt-m reveal"><a class="btn" href="contact.html">Enrol your puppy
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <div class="mono" style="display:grid;place-content:center;width:66px;height:66px;border-radius:50%;background:var(--cream)"><img src="assets/logo.png" alt="Puppies 101 paw logo" style="width:48px;height:48px;object-fit:contain"></div>
+        <p class="serif-caps" style="font-size:.7rem;color:var(--gold);margin:12px 0 0">Puppies 101</p>
+        <p style="opacity:.8;max-width:34ch;margin-top:14px">Positive, force-free puppy training with Marilize — socialisation, foundations &amp; obedience for confident, happy dogs.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a class="flink" href="about.html">About Marilize</a>
+        <a class="flink" href="services.html">Services</a>
+        <a class="flink" href="gallery.html">Gallery</a>
+        <a class="flink" href="testimonials.html">Happy Tails</a>
+        <a class="flink" href="faq.html">FAQ</a>
+        <a class="flink" href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <a class="flink" href="tel:+27796963812">079 696 3812 (Call / WhatsApp)</a>
+        <a class="flink" href="mailto:marilize@puppies101.co.za">marilize@puppies101.co.za</a>
+        <a class="flink" href="https://www.facebook.com/Puppies101PuppySchool" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> Puppies 101. All rights reserved.</span>
+      <span class="serif-caps" style="font-size:.66rem">Force-Free &middot; MERA Standards</span>
+    </div>
+  </div>
+</footer>
+
+<script src="image-slot.js"></script>
+<script src="scripts/site.js?v=2"></script>
+<script src="scripts/lang.js?v=1"></script>
+</body>
+</html>

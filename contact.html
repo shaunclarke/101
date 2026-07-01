@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enrol — Puppies 101</title>
+<meta name="description" content="Enrol your puppy with Puppies 101. Force-free training with Marilize — your pup's best start is just a message away.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="stylesheet" href="styles/brand.css?v=9">
+<link rel="stylesheet" href="themes/puppy-blue.css">
+</head>
+<body>
+
+<svg class="rough-defs" aria-hidden="true"><defs>
+  <filter id="brushy" x="-12%" y="-30%" width="124%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.013 0.02" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="13" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="brushy-wide" x="-6%" y="-40%" width="112%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.014" numOctaves="3" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="20" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs></svg>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brandmark" href="index.html" aria-label="Puppies 101 — home">
+      <span class="mono" style="display:grid;place-content:center;width:54px;height:54px"><img src="assets/logo.png" alt="Puppies 101 paw logo" style="width:54px;height:54px;object-fit:contain"></span>
+      <span class="stack"><span class="name">Puppies 101</span><span class="role">Force-Free Puppy Training</span></span>
+    </a>
+    <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <nav class="nav__links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="testimonials.html">Happy Tails</a>
+      <a href="faq.html">FAQ</a>
+      <span class="nav__cta"><a class="btn btn--blush" href="contact.html" aria-current="page">Enrol Now</a></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <p class="crumb reveal">Let's chat!</p>
+    <h1 class="reveal" data-d="1">Your pup's best start is a <span class="script">message</span> away</h1>
+    <p class="lede reveal" data-d="2">Tell us your puppy's age and what you'd like to work on, and we'll recommend the perfect class. We can't wait to meet your pup!</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:6px">
+  <div class="wrap grid-2" style="align-items:start;gap:clamp(28px,4vw,60px)">
+
+    <div class="reveal">
+      <a class="wa-cta" href="https://wa.me/27796963812" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9 3 3.5 8.5 3.5 15.5c0 2.4.7 4.7 1.9 6.7L3 29l7-1.8c1.9 1 4 1.6 6.1 1.6 7 0 12.5-5.5 12.5-12.5S23 3 16 3zm0 22.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-3.9 1 1-3.8-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.6 9.8 10.2 5.2 16 5.2S26.4 9.8 26.4 15.5 21.8 25.7 16 25.7zm6-7.6c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-1.7-.9-2.9-1.6-4-3.6-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg>
+        <span><span class="t1">Call / WhatsApp</span><br><span class="t2">079 696 3812 &middot; usually replies fast</span></span>
+      </a>
+
+      <form class="mt-l" onsubmit="return handleEnquiry(event)">
+        <div class="form-field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="grid-2" style="gap:18px">
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@email.com" required>
+          </div>
+          <div class="form-field">
+            <label for="age">Puppy's age</label>
+            <input id="age" name="age" type="text" placeholder="e.g. 10 weeks">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="service">Which service are you interested in?</label>
+          <select id="service" name="service">
+            <option>Puppy Socialisation</option>
+            <option>Basic Obedience &amp; Life Skills Training</option>
+            <option>Fun, Positive &amp; Reward Based Training</option>
+            <option>Behaviour Consultation</option>
+            <option>At-home, one-on-one training</option>
+            <option>Not sure yet — help me choose!</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="msg">Tell us about your puppy</label>
+          <textarea id="msg" name="msg" placeholder="Breed, age, and what you'd love to work on... or just say hi!"></textarea>
+        </div>
+        <button class="btn btn--blush" type="submit" style="width:100%;justify-content:center">Send via WhatsApp
+          <svg viewBox="0 0 32 32" fill="currentColor" style="width:1.15em;height:1.15em"><path d="M16 3C9 3 3.5 8.5 3.5 15.5c0 2.4.7 4.7 1.9 6.7L3 29l7-1.8c1.9 1 4 1.6 6.1 1.6 7 0 12.5-5.5 12.5-12.5S23 3 16 3zm0 22.7c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-3.9 1 1-3.8-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.6 9.8 10.2 5.2 16 5.2S26.4 9.8 26.4 15.5 21.8 25.7 16 25.7zm6-7.6c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-1.7-.9-2.9-1.6-4-3.6-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg>
+        </button>
+        <p style="text-align:center;margin:14px 0 0;font-size:.85rem;color:var(--ink-2)">Prefer email? <a href="#" id="emailInstead" style="color:var(--blush-bright);text-decoration:underline;text-underline-offset:2px">Send as an email instead</a></p>
+        <p id="formNote" class="hand" style="display:none;color:var(--blush-bright);font-size:1.3rem;text-align:center;margin-top:16px"></p>
+      </form>
+    </div>
+
+    <div class="reveal" data-d="1">
+      <div class="contact-card">
+        <span class="script" style="color:var(--blush);font-size:2.4rem;line-height:1">Let's chat!</span>
+        <p class="hand" style="font-size:1.3rem;opacity:.9;margin:6px 0 26px">Find us here &#10549;</p>
+        <a class="contact-chip" href="tel:+27796963812">
+          <span class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L19 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 5 6 2 2 0 0 1 5 4z"/></svg></span>
+          <span><span class="lbl">Call / WhatsApp</span><br><span class="val">079 696 3812</span></span>
+        </a>
+        <span class="contact-chip">
+          <span class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <span><span class="lbl">Where to find us</span><br><span class="val">Durbanville, Cape Town</span></span>
+        </span>
+        <a class="contact-chip" href="mailto:marilize@puppies101.co.za">
+          <span class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <span><span class="lbl">Email</span><br><span class="val" style="font-size:.86rem;text-transform:lowercase;letter-spacing:.02em">marilize@puppies101.co.za</span></span>
+        </a>
+        <a class="contact-chip" href="https://www.facebook.com/Puppies101PuppySchool" target="_blank" rel="noopener">
+          <span class="ring"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5.5h-3c-2 0-3.5 1.6-3.5 3.6V11H8v3h2.5v7h3.5v-7h2.6l.4-3H14V9.6c0-.4.3-.6.6-.6z"/></svg></span>
+          <span><span class="lbl">Facebook</span><br><span class="val" style="font-size:.95rem">Puppies101PuppySchool</span></span>
+        </a>
+      </div>
+
+      <div class="photo-frame" style="aspect-ratio:5/4;margin-top:24px">
+        <span class="tape" style="top:-15px;left:40px"></span>
+        <image-slot id="contact-photo" src="assets/photos/contact-photo.webp" shape="rect" placeholder="Drop a joyful puppy photo"></image-slot>
+      </div>
+
+      <p class="center display mt-l" style="font-size:clamp(1.2rem,3vw,1.7rem)">Where <span class="script text-blush" style="font-size:1.3em">good dogs</span> begin.</p>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <div class="mono" style="display:grid;place-content:center;width:66px;height:66px;border-radius:50%;background:var(--cream)"><img src="assets/logo.png" alt="Puppies 101 paw logo" style="width:48px;height:48px;object-fit:contain"></div>
+        <p class="serif-caps" style="font-size:.7rem;color:var(--gold);margin:12px 0 0">Puppies 101</p>
+        <p style="opacity:.8;max-width:34ch;margin-top:14px">Positive, force-free puppy training with Marilize — socialisation, foundations &amp; obedience for confident, happy dogs.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a class="flink" href="about.html">About Marilize</a>
+        <a class="flink" href="services.html">Services</a>
+        <a class="flink" href="gallery.html">Gallery</a>
+        <a class="flink" href="testimonials.html">Happy Tails</a>
+        <a class="flink" href="faq.html">FAQ</a>
+        <a class="flink" href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <a class="flink" href="tel:+27796963812">079 696 3812 (Call / WhatsApp)</a>
+        <a class="flink" href="mailto:marilize@puppies101.co.za">marilize@puppies101.co.za</a>
+        <a class="flink" href="https://www.facebook.com/Puppies101PuppySchool" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> Puppies 101. All rights reserved.</span>
+      <span class="serif-caps" style="font-size:.66rem">Force-Free &middot; MERA Standards</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Static sites can't email on their own, so we hand the enquiry off to a real
+// channel: WhatsApp (primary) or the visitor's email client (fallback).
+var WA_NUMBER = '27796963812';
+var TO_EMAIL  = 'marilize@puppies101.co.za';
+
+function collectEnquiry(){
+  var v = function(id){ var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+  return {
+    name: v('name'), email: v('email'), age: v('age'),
+    service: v('service'), msg: v('msg')
+  };
+}
+
+function buildMessage(d){
+  var lines = [
+    'Hi Marilize! I\u2019d like to enquire about puppy training.',
+    '',
+    'Name: ' + (d.name || '\u2014'),
+    'Email: ' + (d.email || '\u2014'),
+    'Puppy\u2019s age: ' + (d.age || '\u2014'),
+    'Interested in: ' + (d.service || '\u2014')
+  ];
+  if (d.msg) { lines.push('', 'About my puppy:', d.msg); }
+  return lines.join('\n');
+}
+
+function showNote(){
+  var note = document.getElementById('formNote');
+  note.style.display = 'block';
+  note.textContent = "Opening your message \u2014 just hit send and we'll be in touch!";
+}
+
+function handleEnquiry(e){
+  e.preventDefault();
+  var form = e.target;
+  if (!form.checkValidity()) { form.reportValidity(); return false; }
+  var d = collectEnquiry();
+  var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(buildMessage(d));
+  window.open(url, '_blank', 'noopener');
+  showNote();
+  return false;
+}
+
+document.addEventListener('DOMContentLoaded', function(){
+  var link = document.getElementById('emailInstead');
+  if (link) link.addEventListener('click', function(ev){
+    ev.preventDefault();
+    var d = collectEnquiry();
+    var subject = 'Puppy training enquiry' + (d.name ? ' \u2014 ' + d.name : '');
+    var mail = 'mailto:' + TO_EMAIL + '?subject=' + encodeURIComponent(subject) +
+               '&body=' + encodeURIComponent(buildMessage(d));
+    window.location.href = mail;
+    showNote();
+  });
+});
+</script>
+<script src="image-slot.js"></script>
+<script src="scripts/site.js?v=2"></script>
+<script src="scripts/lang.js?v=1"></script>
+</body>
+</html>
